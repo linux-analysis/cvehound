@@ -55,8 +55,6 @@ DEFAULT_BRANCHES = (
 missing_backports = [
     ('CVE-2022-0998', 'stable/linux-5.15.y'),
     ('CVE-2023-4133', 'stable/linux-5.10.y'),
-    ('CVE-2023-4133', 'stable/linux-5.15.y'),
-    ('CVE-2023-4133', 'stable/linux-6.1.y'),
     ('CVE-2023-23005', 'stable/linux-6.1.y'),
     ('CVE-2024-26595', 'stable/linux-5.10.y'),
     ('CVE-2024-26595', 'stable/linux-5.15.y'),
